@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+}
+.container {
+    width: 530px;
+    margin: 10px auto;
+    border: 2px solid #000;
+}
+.topo {
+    height: 240px;
+    display: flex;
+}
+.foto {
+    width: 235px;
+    height: 295px;
+    border-right: 2px solid #000;
+    padding: 10px;
+}
+
+.espaco {
+    flex: 1;
+}
+.contato {
+    width: 235px;
+    height: 55px;
+    background-color: white;
+    border: 2px solid #000;
+}
+.contato a {
+    color: blue;
+    font-size: 18px;
+}
+.informacao {
+    height: 42px;
+    border-top: 1px solid #aaa;
+    padding: 7px 0;
+    font-size: 18px;
+}
+.primeiro {
+    margin-top: 0;
+    margin-bottom: 40px;
+    border-top: 1px solid #aaa;
+    border-bottom: 1px solid #aaa;
+    padding: 10px 0;
+    font-size: 18px;
+}
+.segundo {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #aaa;
+    padding-bottom: 10px;
+    font-size: 18px;
+}
+.caixas {
+    display: flex;
+    gap: 0;
+    padding-bottom: 0;
+}
+.caixa {
+    width: 105px;
+    height: 110px;
+    border: 2px solid #555;
+    font-size: 18px;
+    padding: 2px;
+    margin-right: 2px;
+}
